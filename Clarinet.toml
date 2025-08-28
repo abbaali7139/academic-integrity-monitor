@@ -1,12 +1,24 @@
 [project]
 name = "academic-integrity-monitor"
-description = ""
+description = "Academic integrity monitoring and plagiarism prevention system"
 authors = []
 telemetry = true
 cache_dir = "./.cache"
 
-# [contracts.counter]
-# path = "contracts/counter.clar"
+[contracts.assignment-registry]
+path = "contracts/assignment-registry.clar"
+
+[contracts.plagiarism-detector]
+path = "contracts/plagiarism-detector.clar"
+
+[contracts.investigation-manager]
+path = "contracts/investigation-manager.clar"
+
+[contracts.intervention-program]
+path = "contracts/intervention-program.clar"
+
+[contracts.policy-enforcer]
+path = "contracts/policy-enforcer.clar"
 
 [repl.analysis]
 passes = ["check_checker"]
